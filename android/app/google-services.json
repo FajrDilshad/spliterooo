@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "748282390036",
+    "project_id": "spliteroo-baa6c",
+    "storage_bucket": "spliteroo-baa6c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:748282390036:android:989d29cf9f4ee65a876901",
+        "android_client_info": {
+          "package_name": "com.spliteroo.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASM7qmeJ4HwYAZmY6PYUqtS9bcqwFQK9c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
